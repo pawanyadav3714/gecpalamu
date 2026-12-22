@@ -84,7 +84,7 @@ export default function Home() {
         {/* Hero Section */}
         <section className="relative min-h-[450px] md:min-h-[550px] h-auto md:h-[700px] rounded-[1.5rem] md:rounded-3xl overflow-hidden group mx-2 md:mx-0">
           <img
-          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbKGVN7l1GWpfaIqnlvRpC6XQhzEvtaZVNS9uHnMmBKmLZJgp_SeUcWeC5&s=10"
+          src="/Hack/h100.png"
           alt="College Campus"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
           referrerPolicy="no-referrer"
