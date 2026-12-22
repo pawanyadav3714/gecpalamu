@@ -84,7 +84,7 @@ export default function Home() {
         {/* Hero Section */}
         <section className="relative min-h-[450px] md:min-h-[550px] h-auto md:h-[700px] rounded-[1.5rem] md:rounded-3xl overflow-hidden group mx-2 md:mx-0">
           <img
-          src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QadhBo4D4sGBEIliDUDqBjVhDD5N4DWgd_brEbqUbljnzUr846JQI3-MPMBuAp2Czjnr_PLClI4xYQLJkq3d48glG7dD9DRV35rTaxlV3ft5TX9glU1OIUbSmAotPXlkAmsPe6=s1360-w1360-h1020-rw"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbKGVN7l1GWpfaIqnlvRpC6XQhzEvtaZVNS9uHnMmBKmLZJgp_SeUcWeC5&s=10"
           alt="College Campus"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
           referrerPolicy="no-referrer"
